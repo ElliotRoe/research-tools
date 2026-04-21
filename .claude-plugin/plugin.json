@@ -1,0 +1,11 @@
+{
+  "name": "research-agent",
+  "version": "0.1.0",
+  "description": "Deep academic research agent using an Undermind-inspired saturation-driven search loop over Semantic Scholar.",
+  "author": {
+    "name": "Elliot Roe",
+    "email": "elliotbroe@gmail.com"
+  },
+  "keywords": ["research", "academic", "semantic-scholar", "literature-review"],
+  "license": "MIT"
+}
