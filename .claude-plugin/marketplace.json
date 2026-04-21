@@ -1,0 +1,13 @@
+{
+    "name": "financial-services-plugins",
+    "owner": {
+      "name": "Elliot Roe"
+    },
+    "plugins": [
+      {
+        "name": "literature-research",
+        "source": "./literature-research",
+        "description": "Research tools and skills for academic literature"
+      }
+    ]
+  }
