@@ -1,8 +1,13 @@
 {
   "mcpServers": {
     "semantic-scholar": {
-      "command": "node",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/semantic-scholar/dist/index.js"],
+      "command": "uv",
+      "args": [
+        "--directory",
+        "${CLAUDE_PLUGIN_ROOT}/servers/semantic-scholar",
+        "run",
+        "semantic-scholar-mcp"
+      ],
       "env": {
         "SEMANTIC_SCHOLAR_API_KEY": "${SEMANTIC_SCHOLAR_API_KEY:-}"
       }

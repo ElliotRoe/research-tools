@@ -7,5 +7,12 @@ node_modules/
 # Logs
 *.log
 
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.egg-info/
+
 # OS files
 .DS_Store

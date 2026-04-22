@@ -12,20 +12,19 @@ Claude Code plugin for deep academic literature research over Semantic Scholar.
 
 ## Semantic Scholar server
 
-The MCP server is precompiled to `servers/semantic-scholar/dist` so install-time build is not required.
+The MCP server runs locally via `uv` from `servers/semantic-scholar`.
 
-### Local build (for development)
+### Local setup (for development)
 
 ```bash
 cd servers/semantic-scholar
-npm install
-npm run build
+uv sync
 ```
 
 ### Local run
 
 ```bash
-node servers/semantic-scholar/dist/index.js
+uv --directory servers/semantic-scholar run semantic-scholar-mcp
 ```
 
 ## Environment variables
